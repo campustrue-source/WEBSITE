@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMPL — Premium Skincare Ampoule</title>
+  <meta name="description" content="AMPL. 피부 본연의 빛을 되찾는 프리미엄 앰플 스킨케어.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">AMPL.</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#story">Story</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <a href="#shop" class="nav__cta">Shop Now</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu__links">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#ingredients">Ingredients</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#shop" class="mobile-menu__cta">Shop Now</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero — Fullscreen Video -->
+  <header class="hero" id="hero">
+    <div class="hero__video-wrap">
+      <video class="hero__video" autoplay muted loop playsinline preload="auto">
+        <source src="753504dc216243a24d46a792072f445e_1774501392_vx1ui0x7.mp4" type="video/mp4">
+      </video>
+      <div class="hero__video-overlay"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__text">
+        <p class="hero__tag reveal-up">Precision Skincare</p>
+        <h1 class="hero__title reveal-up">
+          피부 본연의<br>
+          <span class="hero__title--accent">빛</span>을 되찾다
+        </h1>
+        <p class="hero__desc reveal-up">
+          99.8% 고순도 활성 성분을 담은 앰플 한 방울이<br>
+          피부 깊은 곳까지 침투하여 근본적인 변화를 만듭니다.
+        </p>
+        <div class="hero__actions reveal-up">
+          <a href="#products" class="btn btn--primary">컬렉션 보기</a>
+          <a href="#story" class="btn btn--ghost btn--ghost-light">브랜드 스토리</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-line hero__scroll-line--light"></div>
+    </div>
+  </header>
+
+  <!-- Brand Story -->
+  <section class="story" id="story">
+    <div class="story__inner">
+      <div class="story__left reveal-up">
+        <p class="section-tag">Our Philosophy</p>
+        <h2 class="story__headline">
+          Less is more.<br>
+          단 하나의 앰플로<br>
+          충분합니다.
+        </h2>
+      </div>
+      <div class="story__right">
+        <p class="story__text reveal-up">
+          AMPL은 복잡한 스킨케어 루틴 대신, 과학적으로 검증된 고농축 앰플 하나로
+          피부의 근본적인 변화를 추구합니다. 불필요한 성분을 배제하고,
+          피부가 진정으로 필요로 하는 활성 성분만을 최적의 농도로 담았습니다.
+        </p>
+        <p class="story__text reveal-up">
+          서울의 피부과학 연구소에서 3년간의 임상 연구를 거쳐 탄생한 AMPL은,
+          매일 아침저녁 한 방울로 눈에 보이는 변화를 경험하게 합니다.
+        </p>
+        <div class="story__stats reveal-up">
+          <div class="story__stat">
+            <span class="story__stat-number">3년</span>
+            <span class="story__stat-label">임상 연구</span>
+          </div>
+          <div class="story__stat">
+            <span class="story__stat-number">12종</span>
+            <span class="story__stat-label">활성 성분</span>
+          </div>
+          <div class="story__stat">
+            <span class="story__stat-number">98.4%</span>
+            <span class="story__stat-label">만족도</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="products__header">
+      <p class="section-tag reveal-up">The Collection</p>
+      <h2 class="products__title reveal-up">당신의 피부를 위한 선택</h2>
+    </div>
+    <div class="products__bento">
+      <article class="product-card product-card--featured reveal-up">
+        <div class="product-card__image">
+          <div class="product-card__placeholder">
+            <i class="ph ph-drop-half-bottom" style="font-size:3rem;"></i>
+          </div>
+        </div>
+        <div class="product-card__info">
+          <span class="product-card__badge">Best Seller</span>
+          <h3 class="product-card__name">Radiance Ampoule</h3>
+          <p class="product-card__desc">비타민 C 유도체 15% 함유. 칙칙한 피부톤을 환하게 밝혀주는 광채 앰플.</p>
+          <div class="product-card__bottom">
+            <span class="product-card__price">₩89,000</span>
+            <button class="btn btn--small">자세히 보기</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card reveal-up">
+        <div class="product-card__image">
+          <div class="product-card__placeholder product-card__placeholder--warm">
+            <i class="ph ph-timer" style="font-size:2.5rem;"></i>
+          </div>
+        </div>
+        <div class="product-card__info">
+          <h3 class="product-card__name">Renewal Ampoule</h3>
+          <p class="product-card__desc">레티놀 0.3% + 바쿠치올 복합체. 밤사이 피부 턴오버를 촉진합니다.</p>
+          <div class="product-card__bottom">
+            <span class="product-card__price">₩95,000</span>
+            <button class="btn btn--small">자세히 보기</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card reveal-up">
+        <div class="product-card__image">
+          <div class="product-card__placeholder product-card__placeholder--cool">
+            <i class="ph ph-waves" style="font-size:2.5rem;"></i>
+          </div>
+        </div>
+        <div class="product-card__info">
+          <h3 class="product-card__name">Hydra Ampoule</h3>
+          <p class="product-card__desc">5중 히알루론산 + 세라마이드. 48시간 깊은 보습을 선사합니다.</p>
+          <div class="product-card__bottom">
+            <span class="product-card__price">₩79,000</span>
+            <button class="btn btn--small">자세히 보기</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card product-card--wide reveal-up">
+        <div class="product-card__image">
+          <div class="product-card__placeholder product-card__placeholder--green">
+            <i class="ph ph-leaf" style="font-size:2.5rem;"></i>
+          </div>
+        </div>
+        <div class="product-card__info">
+          <h3 class="product-card__name">Calm Ampoule</h3>
+          <p class="product-card__desc">센텔라 아시아티카 + 판테놀. 민감해진 피부를 빠르게 진정시킵니다.</p>
+          <div class="product-card__bottom">
+            <span class="product-card__price">₩85,000</span>
+            <button class="btn btn--small">자세히 보기</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Ingredients -->
+  <section class="ingredients" id="ingredients">
+    <div class="ingredients__inner">
+      <div class="ingredients__header">
+        <p class="section-tag reveal-up">Key Ingredients</p>
+        <h2 class="ingredients__title reveal-up">과학이 선택한 성분</h2>
+        <p class="ingredients__subtitle reveal-up">피부과학 연구진이 엄선한 고순도 활성 성분만을 사용합니다.</p>
+      </div>
+      <div class="ingredients__grid">
+        <div class="ingredient-item reveal-up">
+          <div class="ingredient-item__icon">
+            <i class="ph ph-sun-dim"></i>
+          </div>
+          <div class="ingredient-item__content">
+            <h3>Vitamin C Derivative</h3>
+            <p>기존 비타민 C 대비 3배 높은 안정성과 침투력. 멜라닌 생성을 억제하여 맑은 피부톤을 유지합니다.</p>
+          </div>
+          <span class="ingredient-item__concentration">15%</span>
+        </div>
+        <div class="ingredient-item reveal-up">
+          <div class="ingredient-item__icon">
+            <i class="ph ph-moon-stars"></i>
+          </div>
+          <div class="ingredient-item__content">
+            <h3>Encapsulated Retinol</h3>
+            <p>캡슐화 기술로 자극은 최소화하고, 피부 깊은 층에서 천천히 방출되어 효과를 극대화합니다.</p>
+          </div>
+          <span class="ingredient-item__concentration">0.3%</span>
+        </div>
+        <div class="ingredient-item reveal-up">
+          <div class="ingredient-item__icon">
+            <i class="ph ph-drop"></i>
+          </div>
+          <div class="ingredient-item__content">
+            <h3>5-Layer Hyaluronic Acid</h3>
+            <p>분자량이 다른 5종의 히알루론산이 피부 각 층에 수분을 채워 48시간 보습 효과를 실현합니다.</p>
+          </div>
+          <span class="ingredient-item__concentration">2%</span>
+        </div>
+        <div class="ingredient-item reveal-up">
+          <div class="ingredient-item__icon">
+            <i class="ph ph-plant"></i>
+          </div>
+          <div class="ingredient-item__content">
+            <h3>Centella Asiatica</h3>
+            <p>마다가스카르산 센텔라 추출물이 손상된 피부 장벽을 빠르게 복구하고 진정시킵니다.</p>
+          </div>
+          <span class="ingredient-item__concentration">8%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="reviews" id="reviews">
+    <div class="reviews__inner">
+      <div class="reviews__left">
+        <p class="section-tag reveal-up">Real Stories</p>
+        <h2 class="reviews__title reveal-up">직접 경험한<br>변화의 기록</h2>
+      </div>
+      <div class="reviews__right">
+        <blockquote class="review-card reveal-up">
+          <div class="review-card__stars">
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+          </div>
+          <p class="review-card__text">"2주 만에 피부결이 달라졌어요. 아침에 세안 후 거울을 보는 게 즐거워졌습니다. 이제 다른 세럼은 필요 없어요."</p>
+          <footer class="review-card__author">
+            <span class="review-card__name">김서연</span>
+            <span class="review-card__detail">32세 / Radiance Ampoule 사용 8주</span>
+          </footer>
+        </blockquote>
+        <blockquote class="review-card reveal-up">
+          <div class="review-card__stars">
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+          </div>
+          <p class="review-card__text">"민감성 피부라 새 제품 쓸 때마다 걱정이었는데, Calm Ampoule은 자극 없이 진정 효과가 확실해요."</p>
+          <footer class="review-card__author">
+            <span class="review-card__name">이준혁</span>
+            <span class="review-card__detail">28세 / Calm Ampoule 사용 4주</span>
+          </footer>
+        </blockquote>
+        <blockquote class="review-card reveal-up">
+          <div class="review-card__stars">
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph-fill ph-star"></i>
+            <i class="ph ph-star"></i>
+          </div>
+          <p class="review-card__text">"보습력이 하루종일 유지되는 건 처음이에요. 건조한 사무실에서도 피부가 촉촉합니다."</p>
+          <footer class="review-card__author">
+            <span class="review-card__name">박하은</span>
+            <span class="review-card__detail">26세 / Hydra Ampoule 사용 6주</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="shop">
+    <div class="cta__inner reveal-scale">
+      <h2 class="cta__title">지금, 당신의 피부에<br>변화를 선물하세요.</h2>
+      <p class="cta__desc">첫 구매 고객에게 15% 할인과 무료 배송을 드립니다.</p>
+      <a href="#" class="btn btn--primary btn--large">지금 구매하기</a>
+      <p class="cta__note">14일 무료 반품 보장</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">AMPL.</a>
+          <p class="footer__tagline">Precision Skincare, Visible Results.</p>
+        </div>
+        <div class="footer__columns">
+          <div class="footer__col">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="#">All Products</a></li>
+              <li><a href="#">Best Sellers</a></li>
+              <li><a href="#">New Arrivals</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Shipping</a></li>
+              <li><a href="#">Returns</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">YouTube</a></li>
+              <li><a href="#">Newsletter</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 AMPL. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
